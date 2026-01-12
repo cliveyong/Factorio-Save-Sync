@@ -22,6 +22,6 @@ A lightweight Python launcher that syncs Factorio save files between devices (or
 ## Prerequisites and How to Use:
 1. Factorio installed on your system
 2. Install dependencies
-3. Declare the world to be saved in the .env file (ex. 'worldx.zip') along with API base
+3. Declare the world to be saved in the .env file (ex. 'yourWorld.zip') along with API base
 4. Run the launcher
    - First-time setup: The launcher will attempt to auto-detect your Factorio installation. If not found, you will be asked to locate it manually.
