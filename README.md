@@ -4,10 +4,10 @@ A lightweight Python launcher that syncs Factorio save files between devices (or
 
 ## Key Technical Highlights
 - **Presigned URL System for Secure File Syncing**
-   - Built an automated save upload and download system that uses ephemeral signed S3 URLs on serverless architecture and cloud file access.
-   - Python launcher requests URLS from an AWS API Gateway endpoint, the API triggers a lambda function that validates the filename and returns a signed URL. 
+   - Built an automated save upload + download system that uses ephemeral signed S3 URLs on serverless architecture and cloud file access.
+   - Python launcher requests URLs from an AWS API Gateway endpoint, the API triggers a lambda function that validates the filename, which returns a signed URL. 
 - **Least-Privilege IAM Policy Design**
-   - Replaced full-access policies with custom least-privilege IAM roles to restrict Lambda function capabilities.
+   - Replaced full-access policies with custom least-privilege IAM roles to prevent potential Lambda function vulnerabilities.
    - Implemented input validation and file type restrictions to enhance security controls and reduce risk from black hats.
 - **Cross-Platform Save Directory Resolution**
    - Implemented ability to detect the device operating system and dynamically resolve the default save folder location on Windows/macOS/Linux.
